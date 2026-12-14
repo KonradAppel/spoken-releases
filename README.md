@@ -2,8 +2,8 @@
 
 Official downloadable macOS builds and the Sparkle update feed for Spoken.
 
-[Download Spoken 0.2.17 (Build 31)](https://github.com/KonradAppel/spoken-releases/releases/download/v0.2.17-alpha.1-test.31/Spoken-0.2.17-alpha.1-build.31-arm64.dmg)
-· [Release notes](https://github.com/KonradAppel/spoken-releases/releases/tag/v0.2.17-alpha.1-test.31)
+[Download Spoken 0.2.18 (Build 32)](https://github.com/KonradAppel/spoken-releases/releases/download/v0.2.18-alpha.1-test.32/Spoken-0.2.18-alpha.1-build.32-arm64.dmg)
+· [Release notes](https://github.com/KonradAppel/spoken-releases/releases/tag/v0.2.18-alpha.1-test.32)
 
 ## Install
 
